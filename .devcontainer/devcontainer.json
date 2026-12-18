@@ -1,0 +1,10 @@
+{
+  "name": "Cloud Kali",
+  "image": "kalilinux/kali-rolling:latest",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postCreateCommand": "apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y kali-linux-headless python3 git curl",
+  "forwardPorts": [3000],
+  "remoteUser": "root"
+}
