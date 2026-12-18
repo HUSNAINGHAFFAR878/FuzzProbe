@@ -1,10 +1,10 @@
 {
   "name": "Cloud Kali",
-  "image": "kalilinux/kali-rolling:latest",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
-  "postCreateCommand": "apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y kali-linux-headless python3 git curl",
+  "postCreateCommand": "docker pull kalilinux/kali-rolling:latest && docker pull bkimminich/juice-shop:latest",
   "forwardPorts": [3000],
-  "remoteUser": "root"
+  "remoteUser": "vscode"
 }
